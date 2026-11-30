@@ -27,10 +27,10 @@
 
     <properties>
         <java.version>21</java.version>
-        <aws-sdk.version>2.59.5</aws-sdk.version>
+        <aws-sdk.version>2.59.10</aws-sdk.version>
         <bootstrap.version>5.3.9</bootstrap.version>
         <bootstrap-icons.version>1.13.2</bootstrap-icons.version>
-        <spotless.version>3.11.0</spotless.version>
+        <spotless.version>3.12.0</spotless.version>
         <palantir-java-format.version>2.103.0</palantir-java-format.version>
     </properties>
 
